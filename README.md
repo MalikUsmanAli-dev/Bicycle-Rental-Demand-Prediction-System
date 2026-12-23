@@ -87,16 +87,16 @@ Recall is the primary selection metric because missing a real capacity alert is 
 
 Run `python train_model.py` and copy the actual values from `metrics_report.txt` into this section. Do not invent or estimate scores.
 
-- Rows before cleaning: **[fill from report]**
-- Rows after cleaning: **[fill from report]**
-- Validation Linear Regression MAE: **[fill from report]**
-- Validation median baseline MAE: **[fill from report]**
-- Selected classifier: **[fill from report]**
-- Test MAE: **[fill from report]**
-- Test recall: **[fill from report]**
-- Test precision: **[fill from report]**
-- Test accuracy: **[fill from report]**
-- Confusion matrix: **[fill from report]**
+- Rows before cleaning: **17,379**
+- Rows after cleaning: **17,379**
+- Validation Linear Regression MAE: **115.01 rentals**
+- Validation median baseline MAE: **199.60 rentals**
+- Selected classifier: **Random Forest**
+- Test MAE: **115.53 rentals**
+- Test recall: **88.7%**
+- Test precision: **97.6%**
+- Test accuracy: **90.8%**
+- Confusion matrix: **[[1060, 51], [268, 2097]]**
 
 Paste the completed classifier comparison table from `metrics_report.txt` here.
 
