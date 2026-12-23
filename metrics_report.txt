@@ -1,0 +1,30 @@
+CS-402L LAB 12 - ACTUAL TRAINING RESULTS
+Rows before cleaning: 17379
+Rows after cleaning: 17379
+Train rows: 10427
+Validation rows: 3476
+Test rows: 3476
+Cutoff: 100 rentals per hour
+
+REGRESSION
+Validation Linear Regression MAE: 115.009
+Validation median baseline MAE: 199.601
+Test Linear Regression MAE: 115.527
+
+CLASSIFIER VALIDATION COMPARISON
+                  Classifier  Validation Recall  Validation Precision  Validation Accuracy  Validation F1
+               Random Forest           0.919139              0.980069             0.929517       0.948627
+               Decision Tree           0.918732              0.967894             0.920886       0.942673
+Support Vector Machine (SVM)           0.900041              0.985320             0.919735       0.940752
+         Logistic Regression           0.889476              0.968584             0.901323       0.927346
+
+Selected classifier: Random Forest
+Primary metric: Recall
+Test Recall: 0.8867
+Test Precision: 0.9763
+Test Accuracy: 0.9082
+Confusion matrix [[TN, FP], [FN, TP]]:
+[[1060   51]
+ [ 268 2097]]
+
+Saved model: model/models.joblib
